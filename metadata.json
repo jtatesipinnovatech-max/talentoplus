@@ -1,0 +1,6 @@
+{
+  "name": "TalentoPlus — Gestión del Talento Humano",
+  "description": "Sistema integral de Evaluación 360°, Gestión de Competencias, Hallazgos y Planes de Acción para Talento Humano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
