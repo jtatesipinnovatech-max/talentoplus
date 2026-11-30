@@ -200,25 +200,6 @@ export const LoginPage: React.FC = () => {
               <ArrowRight className="w-4 h-4" />
             </button>
           </form>
-
-          <div className="mt-8 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 p-4 text-xs text-slate-600 dark:text-slate-300 space-y-1.5">
-            <div className="font-semibold text-slate-800 dark:text-slate-100">
-              Credenciales de prueba disponibles
-            </div>
-            <p>
-              Contraseña universal para todas las cuentas precargadas:{' '}
-              <span className="font-mono-nums font-semibold text-slate-900 dark:text-white">
-                demo
-              </span>
-            </p>
-            <p className="text-slate-500 dark:text-slate-400">
-              También puedes ingresar con otros jefes (
-              <span className="font-mono-nums">jefe.ops@talentoplus.co</span>,{' '}
-              <span className="font-mono-nums">jefe.com@talentoplus.co</span>) o colaboradores (
-              <span className="font-mono-nums">mateo.rojas@talentoplus.co</span>,{' '}
-              <span className="font-mono-nums">paola.jimenez@talentoplus.co</span>).
-            </p>
-          </div>
         </div>
       </div>
     </div>
